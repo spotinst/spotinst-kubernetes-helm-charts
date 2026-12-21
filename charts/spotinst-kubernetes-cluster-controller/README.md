@@ -1,6 +1,6 @@
 # spotinst-kubernetes-cluster-controller
 
-![Version: 1.0.126](https://img.shields.io/badge/Version-1.0.126-informational?style=flat-square) ![AppVersion: 1.0.103](https://img.shields.io/badge/AppVersion-1.0.103-informational?style=flat-square)
+![Version: 1.0.127](https://img.shields.io/badge/Version-1.0.127-informational?style=flat-square) ![AppVersion: 1.0.104](https://img.shields.io/badge/AppVersion-1.0.104-informational?style=flat-square)
 
 A Helm chart for Ocean Controller.
 
